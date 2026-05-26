@@ -1,0 +1,81 @@
+// Hexagon DSP prebuilts for msm8996
+//
+// These files are Qualcomm DSP6 (Hexagon) ELF binaries loaded by fastRPC
+// and audio adsp. They are NOT ARM ELF files, so cc_prebuilt_library_shared
+// would fail ELF validation on them.
+//
+// prebuilt_lib with soc_specific=true installs to /vendor/lib, and sub_dir
+// puts them under /vendor/lib/dsp/ where the Android linker config and
+// fastRPC expect them.
+
+prebuilt_lib {
+    name: "EtsiEaacPlusEncAndCmnModule.so.1",
+    owner: "google",
+    src: "EtsiEaacPlusEncAndCmnModule.so.1",
+    sub_dir: "dsp",
+    soc_specific: true,
+    filename_from_src: true,
+}
+
+prebuilt_lib {
+    name: "HeaacDecoderModule.so.1",
+    owner: "google",
+    src: "HeaacDecoderModule.so.1",
+    sub_dir: "dsp",
+    soc_specific: true,
+    filename_from_src: true,
+}
+
+prebuilt_lib {
+    name: "SAPlusCmnModule.so.1",
+    owner: "google",
+    src: "SAPlusCmnModule.so.1",
+    sub_dir: "dsp",
+    soc_specific: true,
+    filename_from_src: true,
+}
+
+prebuilt_lib {
+    name: "fastrpc_shell_0",
+    owner: "google",
+    src: "fastrpc_shell_0",
+    sub_dir: "dsp",
+    soc_specific: true,
+    filename_from_src: true,
+}
+
+prebuilt_lib {
+    name: "fluence_voiceplus_module.so.1",
+    owner: "google",
+    src: "fluence_voiceplus_module.so.1",
+    sub_dir: "dsp",
+    soc_specific: true,
+    filename_from_src: true,
+}
+
+prebuilt_lib {
+    name: "map_SHARED_LIBS_AAAAAAAAQ.txt",
+    owner: "google",
+    src: "map_SHARED_LIBS_AAAAAAAAQ.txt",
+    sub_dir: "dsp",
+    soc_specific: true,
+    filename_from_src: true,
+}
+
+prebuilt_lib {
+    name: "map_avs_shared_libs.txt",
+    owner: "google",
+    src: "map_avs_shared_libs.txt",
+    sub_dir: "dsp",
+    soc_specific: true,
+    filename_from_src: true,
+}
+
+prebuilt_lib {
+    name: "mmecns_module.so.1",
+    owner: "google",
+    src: "mmecns_module.so.1",
+    sub_dir: "dsp",
+    soc_specific: true,
+    filename_from_src: true,
+}
